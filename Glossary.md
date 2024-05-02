@@ -2,14 +2,6 @@
 
 The sum of the differences, for all consumers, between the price of a product and the price that consumers were willing to pay.
 
-#### Entity
-
-A group of [individuals](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#individual).
-
-#### Individual
-
-A human decision maker.
-
 #### Marginal
 
 Additional unit. Marginal `X` (of `Y`) is the change in `X` (from one more unit of `Y`).
@@ -32,11 +24,11 @@ The sum of [consumer surplus](https://github.com/PolicyEngineIN/tax-benefit-prin
 
 #### Subsidy
 
-A transfer from the government to assist an [individual](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#individual) or [entity](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#entity).
+A transfer from the government to assist an individual or entity.
 
 #### Tax
 
-A mandatory charge paid by an [individual](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#individual) or [entity](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#entity) to the government.
+A mandatory charge paid by an individual or entity to the government.
 
 #### Utility
 
