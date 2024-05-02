@@ -10,6 +10,14 @@ A group of [individuals](https://github.com/PolicyEngineIN/tax-benefit-principle
 
 A human decision maker.
 
+#### Marginal
+
+Additional unit. Related concepts: marginal cost, marginal product, marginal rate of substitution, marginal utility.
+
+#### Marginal
+
+Additional unit. *Marginal `X` of `Y`* is the change in `X` from one more unit of `Y`.
+
 #### Market
 
 A system where buyers and sellers interact to exchange products.
