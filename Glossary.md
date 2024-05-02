@@ -33,3 +33,7 @@ A transfer from the government to assist an [individual](https://github.com/Poli
 #### Tax
 
 A mandatory charge paid by an [individual](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#individual) or [entity](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#entity) to the government.
+
+#### Utility
+
+The amount of satisfaction from an outcome.
