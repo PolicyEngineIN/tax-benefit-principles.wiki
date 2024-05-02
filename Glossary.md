@@ -28,7 +28,7 @@ An intervention by the government to produce an outcome which otherwise might no
 
 #### Social Welfare
 
-The sum of [consumer surplus](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#consumer-surplus) and [producer surplus](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#producer-surplus).
+The sum of [consumer surplus](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#consumer-surplus) and [producer surplus](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#producer-surplus). Also called "total welfare" or "total surplus" or "economic surplus".
 
 #### Subsidy
 
