@@ -1,10 +1,6 @@
 #### Consumer Surplus
 
-The sum of the differences, for all consumers, between the [market price](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#market-price) of a product and the price at which the consumers were willing to pay.
-
-#### Distortion
-
-A deviation from the efficient allocation of resources in a [market](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#market).
+The sum of the differences, for all consumers, between the price of a product and the price at which the consumers were willing to pay.
 
 #### Entity
 
@@ -20,7 +16,7 @@ A system where buyers and sellers interact to exchange products.
 
 #### Producer Surplus
 
-The sum of the differences, for all producers, between the [market price](https://github.com/PolicyEngineIN/tax-benefit-principles/wiki/Glossary#market-price) of a product and the price at which the producers were willing to sell.
+The sum of the differences, for all producers, between the price of a product and the price at which the producers were willing to sell.
 
 #### Regulation
 
