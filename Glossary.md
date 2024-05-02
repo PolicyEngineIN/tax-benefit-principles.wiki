@@ -1,6 +1,6 @@
 #### Consumer Surplus
 
-The sum of the differences, for all consumers, between the price of a product and the price at which the consumers were willing to pay.
+The sum of the differences, for all consumers, between the price of a product and the price that consumers were willing to pay.
 
 #### Entity
 
