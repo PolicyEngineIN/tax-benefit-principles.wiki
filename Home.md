@@ -1,1 +1,1 @@
-Welcome to the tax-benefit-principles wiki!
+See the side menu for a full list of topics.
